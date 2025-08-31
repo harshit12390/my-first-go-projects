@@ -667,7 +667,7 @@ func isToday(anDate string) bool {
 
 func getNSECookie() (string, error) {
 	url := launcher.New().
-		Headless(true). // or false, if you want to see the browser
+		Headless(true).  // or false, if you want to see the browser
 		NoSandbox(true). // <== this is the key
 		MustLaunch()
 
@@ -1617,6 +1617,3 @@ func placeNseOrder(ann Announcement, stock models.Stock, mode string) error {
 	fmt.Printf("Trade API response: %+v\n", resp)
 	return nil
 }
-
-
-
